@@ -1,3 +1,9 @@
+Requirements:
+
+Java 1.8 and Gradle 5.0
+
+https://gradle.org/install/
+
 Go to project directory (where build.gradle is located).
 
 Run:
